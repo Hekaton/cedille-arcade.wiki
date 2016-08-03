@@ -1,0 +1,17 @@
+= Installation
+
+**The only tested raspberry pi is the raspberry pi 3**
+
+== Preparing The SD Card
+
+1. Download the retropie image at https://retropie.org.uk/download/
+2. Write to the image on the SD with ``dd``
+
+== Install
+
+1. Insert SD card inside the raspberry pi
+2. Boot the raspberry pi 
+
+== Load ROM
+
+**TODO**
