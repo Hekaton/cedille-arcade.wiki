@@ -4,3 +4,5 @@ Here is the list of materials:
 
 * Wood
 * Acrylic
+* raspberry pi 3
+* Arcade Button
